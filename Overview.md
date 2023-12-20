@@ -4,7 +4,7 @@ Project description
 
 The project consists of the following components:
 
-## [Node Controller](NodeController.md)
+## [Node Controller](NodeController)
 
 Node controller description
 
@@ -12,6 +12,6 @@ Node controller description
 
 Base station description
 
-## [Cloud Infrastructure/App](CloudInfrastructureApp.md)
+## [Cloud Infrastructure/App](CloudInfrastructureApp)
 
 Cloud backend infrastructure and app description
