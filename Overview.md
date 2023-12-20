@@ -1,4 +1,4 @@
-# Fishwords Capstone Project 2024
+# Project Fishworks Capstone 2024
 
 Project description
 
