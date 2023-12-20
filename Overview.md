@@ -8,7 +8,7 @@ The project consists of the following components:
 
 Node controller description
 
-## [Base Station](BaseStation.md)
+## [Base Station](BaseStation)
 
 Base station description
 
