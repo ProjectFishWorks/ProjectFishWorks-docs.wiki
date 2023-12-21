@@ -6,18 +6,18 @@
 
 | Device | GPIO Required | Status |
 | --- | --- | --- |
-|Temperature/Humidity Sensor| 2x Digital IO |Planned|
-|Water Level Sensor|--|Planned|
-|Water Leak Sensor|--|Planned|
-|Pump Control/Flow Sensor|--|Planned|
-|Light Control|--|Planned|
+|Temperature/Humidity Sensor| 2x Digital IO/I2C|Planned|
+|Water Level Sensor|PWM / I2C / Digital|Planned|
+|Water Leak Sensor|2x Analog/Digital Input|Planned|
+|Pump Control/Flow Sensor|1x PWM Output/1x 5V Interrupt Digital Input |Planned|
+|Light Control|4x PWM |Planned|
 
 ### Phase Two Devices
 
 | Device | Description | Status |
 | --- | --- | --- |
-|PH Sensor|--|Planned|
-|TDS Sensor|--|Planned|
+|PH Sensor|1x Analog/I2C|Planned|
+|TDS Sensor|1x Analog/I2C|Planned|
 
 ### Phase Three Devices
 
