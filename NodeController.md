@@ -6,7 +6,7 @@
 
 | Device | GPIO Required | Status |
 | --- | --- | --- |
-|Temperature/Humidity Sensor|-- |Planned|
+|Temperature/Humidity Sensor| 2x Digital IO |Planned|
 |Water Level Sensor|--|Planned|
 |Water Leak Sensor|--|Planned|
 |Pump Control/Flow Sensor|--|Planned|
