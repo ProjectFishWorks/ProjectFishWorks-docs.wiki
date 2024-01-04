@@ -11,6 +11,7 @@
 |Water Leak Sensor|2x Analog/Digital Input|Planned|
 |Pump Control/Flow Sensor|1x PWM Output/1x 5V Interrupt Digital Input |Planned|
 |Light Control|4x PWM |Planned|
+|AC Outlet Control|8x Digital IO|Planned|
 
 ### Phase Two Devices
 
