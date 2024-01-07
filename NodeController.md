@@ -17,10 +17,11 @@
 
 | Device | Description | Status |
 | --- | --- | --- |
-|PH Sensor|1x Analog/I2C|Planned|
-|TDS Sensor|1x Analog/I2C|Planned|
+|PH Sensor|1x Analog/I2C|Possible|
+|TDS Sensor|1x Analog/I2C|Possible|
 
 ### Phase Three Devices
 
 | Device | Description | Status |
 | --- | --- | --- |
+|Auto Feeder|TBD|Possible|
