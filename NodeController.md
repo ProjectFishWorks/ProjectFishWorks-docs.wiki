@@ -15,13 +15,13 @@
 
 ### Phase Two Devices
 
-| Device | Description | Status |
+| Device | GPIO Required | Status |
 | --- | --- | --- |
 |PH Sensor|1x Analog/I2C|Possible|
 |TDS Sensor|1x Analog/I2C|Possible|
 
 ### Phase Three Devices
 
-| Device | Description | Status |
+| Device | GPIO Required | Status |
 | --- | --- | --- |
 |Auto Feeder|TBD|Possible|
