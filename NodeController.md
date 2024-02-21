@@ -26,6 +26,12 @@
 |RXD|
 |GND|
 
+### CAN Bus
+| GPIO | Notes |
+| --- | --- |
+|GPIO6|CAN RX|
+|GPIO7|CAN TX|
+
 # Supported Node Devices
 
 ## Phase One Devices
