@@ -1,8 +1,34 @@
-# Node Controller
+# PCB
 
-## Supported Node Devices
+## GPIO
 
-### Phase One Devices
+### Header #1 (left)
+
+| GPIO | Notes |
+| --- | --- |
+|3V3|
+|GPIO4|
+|GPIO5|
+|GPIO8|
+|GPIO9|
+|GPIO10|
+|GND|
+
+### Header #2 (right)
+
+| GPIO | Notes |
+| --- | --- |
+|GPIO0|
+|GPIO1|
+|GPIO2|
+|GPIO3|
+|TXD|
+|RXD|
+|GND|
+
+# Supported Node Devices
+
+## Phase One Devices
 
 | Device | GPIO Required | Status |
 | --- | --- | --- |
